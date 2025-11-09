@@ -109,7 +109,7 @@ namespace EshopORM
 
                 Console.WriteLine(" Records added successfully!\n");
 
-                // 🖥️ عرض البيانات المدخلة
+            
                 Console.WriteLine("Products:");
                 Console.WriteLine("----------------------------------------");
                 foreach (var p in context.products.ToList())
